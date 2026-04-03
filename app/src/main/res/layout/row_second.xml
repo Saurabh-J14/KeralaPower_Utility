@@ -48,7 +48,7 @@
             android:layout_marginStart="30dp"
             android:paddingTop="2dp">
 
-            <com.techlabs.apdcl.Utils.ItemViewHelper
+            <com.techlabs.apdcl.Utils.custom.ItemViewHelper
                 android:id="@+id/main_recyclervie"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
